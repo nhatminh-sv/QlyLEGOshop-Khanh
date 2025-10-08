@@ -1,0 +1,13 @@
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\bin\Debug\QuanLyLegoShop.exe.config
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\bin\Debug\QuanLyLegoShop.exe
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\bin\Debug\QuanLyLegoShop.pdb
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\bin\Debug\QuanLyLegoShop.xml
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.vbprojResolveAssemblyReference.cache
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.LoginForm.resources
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.Resources.resources
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.vbproj.GenerateResource.Cache
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.exe
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.xml
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.pdb
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.MainForm.resources
+C:\Users\admin-pc\Desktop\Khanh\QuanLyLegoShop\QuanLyLegoShop\obj\Debug\QuanLyLegoShop.RegisterForm.resources
